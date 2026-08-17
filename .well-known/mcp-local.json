@@ -1,0 +1,31 @@
+{
+  "schema_version": "2025-06",
+  "publisher": {
+    "name": "CSOAI Hive",
+    "legal_entity": "MEOK AI LTD",
+    "url": "https://csoai.org"
+  },
+  "site": {
+    "name": "LandLaw",
+    "domain": "landlaw.ai",
+    "sector": "legal"
+  },
+  "registry": "https://csoai.org/.well-known/mcp.json",
+  "published_mcp_servers_total": 271,
+  "servers": [
+    {
+      "name": "landlaw-ai-mcp",
+      "tool": "landlaw-ai-mcp.check_planning",
+      "description": "Check planning permission and permitted development rights for any UK site from an AI agent or workflow.",
+      "endpoint": "https://landlaw.ai/mcp/landlaw-ai-mcp",
+      "tier": "vertical"
+    },
+    {
+      "name": "landlaw-ai-mcp",
+      "tool": "landlaw-ai-mcp.draft_letter",
+      "description": "Generate citation-backed planning and land-law letters directly from your case-management system.",
+      "endpoint": "https://landlaw.ai/mcp/landlaw-ai-mcp",
+      "tier": "vertical"
+    }
+  ]
+}
